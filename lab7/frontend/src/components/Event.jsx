@@ -4,7 +4,7 @@ const MyButton=()=>{
         alert('Button Clicked')
     }
     return (
-    <button style={{height:"40px",width:"100px"}} onClick={handleClick}>Click Me</button>
+    <button className="bg-black text-white rounded margin p-3" onClick={handleClick}>Click Me</button>
     )
 }
 

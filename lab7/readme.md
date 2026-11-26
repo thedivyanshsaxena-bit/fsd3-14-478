@@ -33,3 +33,23 @@ internal css : create property as object '''
 APP.JSX should be minimum code.
 
 By default button in HTML is submit Button.
+
+## Add Tailwind to existing react project 
+1. open terminal and go to project frontend folder.
+2.install tailwind by 
+`npm install tailwindcss @tailwindcss/vite`
+3. Open vite.config.js 
+4. Add `import tailwindcss from '@tailwindcss/vite';` in first line  
+5. Add `tailwindcss()` after react().
+6. the file should look like 
+```import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+import { defineConfig } from 'vite'
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react(),tailwindcss()],
+})```
+
+7. open src/index.css and remove all contents,then add below line 
+`@import "tailwindcss";`

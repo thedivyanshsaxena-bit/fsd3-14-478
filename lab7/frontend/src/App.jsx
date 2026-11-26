@@ -5,33 +5,22 @@ import { books } from "./data/books.js";
 import { pens } from "./data/pens.js";
 import Event from "./components/Event.jsx";
 
-function Book(props) {
-  const { picUrl, bname, price, quantity, rating } = props.book;
-  return (
-    <div>
-      <img src={picUrl} alt={bname} srcset="" />
-      <h1>{bname}</h1>
-      <h2>Price : {price}</h2>
-      <h3>Quantity : {quantity}</h3>
-      <h4>Rating : {rating}</h4>
-    </div>
-  );
+const MyButton=()=>{
+  const handleSubmit=()=>{
+    let count=1;
+    console.log("Button Clicked !",count);
+    count++;
+  };
+
+  return(
+    <button className="bg-black text-white text-xl rounded-md m-4 px-4 py-2" onClick={handleSubmit}>clicked {count} times!</button>   //class name is for tailwind css
+  )
 }
 
 export default function App() {
   return (
     <>
-      <h1>online book store</h1>
-      <div className="container">
-        <Book book={books[0]} />
-        <Book book={books[1]} />
-        <Book book={books[0]} />
-        <Book book={books[1]} />
-        <Pen pen={pens[0]} />
-        <Pen pen={pens[1]} />
-        <Fruits/>
-        <Event/>      
-      </div>
+      <MyButton/>
     </>
   );
 }
