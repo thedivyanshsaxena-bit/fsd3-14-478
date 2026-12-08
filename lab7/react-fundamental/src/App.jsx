@@ -6,15 +6,17 @@
 import { useState } from "react";
 import MyButton from "./components/MyButton";
 import StateTest from "./components/StateTest";
+import Products from "./components/Products";
 
 export default function App() {
   return (
     <>
+      {/*<MyButton />
       <MyButton />
       <MyButton />
       <MyButton />
-      <MyButton />
-      <StateTest/>
+      <StateTest/>*/}
+      <Products/>
     </>
   );
 }
