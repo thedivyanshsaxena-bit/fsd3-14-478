@@ -4,6 +4,7 @@ import Fruits from "./components/Fruits.jsx";
 import { books } from "./data/books.js";
 import { pens } from "./data/pens.js";
 import Event from "./components/Event.jsx";
+import Products from "./components/Products.jsx";
 
 const MyButton=()=>{
   const handleSubmit=()=>{
@@ -20,7 +21,8 @@ const MyButton=()=>{
 export default function App() {
   return (
     <>
-      <MyButton/>
+      {/*<MyButton/>*/}
+      <Products/>
     </>
   );
 }
